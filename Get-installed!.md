@@ -5,6 +5,6 @@ Now you are ready to use the classes methods, to start routing just use:
 `HuntingRouter::startRouting()`
 
 _http://localhost/page=forum/category=2/thread=1/_ gives the parameters:
-_$_GET['page'] = "forum";_
-_$_GET['category'] = "2";_
-_$_GET['thread'] = "1";_
+$_GET['page'] = "forum";
+$_GET['category'] = "2";
+$_GET['thread'] = "1";
