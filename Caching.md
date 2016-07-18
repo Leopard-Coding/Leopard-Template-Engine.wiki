@@ -1,1 +1,1 @@
-To use caching technologies enable the config "caching". Then files will be cached until the cache expires or the template is changed.
+To use caching technologies enable (true) the configuration value "caching". Then files will be cached until the cache expires (expiry time set in configuration) or the template's file is changed.
