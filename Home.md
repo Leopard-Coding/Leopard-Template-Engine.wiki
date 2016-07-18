@@ -27,4 +27,5 @@ $Templates->headline = 'Example Headline';
 $Templates->content = 'Example Content of My Site';
 
 // the template file ([TEMPLATE_DIRECTORY]/home.[TEMPLATE_FILE_EXTENSION])
+
 $Templates->display('home'); 
