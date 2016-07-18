@@ -8,3 +8,12 @@ plugins/  - Directory for plugin files in PHP
 templates/  - Directory for HTML templates
 
 The names of these directories can be changed in the configuration variables.
+
+Example: simple use the template engine:
+
+// create the $Templates object
+$Templates = new TemplateEngine;
+// example fields to fill in the template
+$Templates->headline = 'Example Headline';
+$Templates->content = 'Example Content of My Site';
+$Templates->display('home');  // the template file ([TEMPLATE_DIRECTORY]/home.[TEMPLATE_FILE_EXTENSION])
