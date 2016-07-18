@@ -1,0 +1,1 @@
+To use caching technologies enable the config "caching". Then files will be cached until the cache expires or the template is changed.
